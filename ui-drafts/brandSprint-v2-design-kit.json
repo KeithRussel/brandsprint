@@ -1,0 +1,36 @@
+{
+  "projectTitle": "BrandSprint",
+  "appType": "AI Design Tool",
+  "colorSystem": {
+    "light": {
+      "primary": "#7F56D9",
+      "secondary": "#101828",
+      "accent": "#F79009",
+      "background": "#FFFFFF",
+      "text": "#101828",
+      "success": "#12B76A",
+      "error": "#F04438"
+    },
+    "dark": {
+      "primary": "#9B5DE5",
+      "secondary": "#F9FAFB",
+      "accent": "#F7B32B",
+      "background": "#1D2939",
+      "text": "#F9FAFB",
+      "success": "#22C55E",
+      "error": "#EF4444"
+    }
+  },
+  "fontPairing": {
+    "heading": "Plus Jakarta Sans",
+    "body": "Plus Jakarta Sans",
+    "mono": "Fira Code"
+  },
+  "designPersonality": {
+    "tone": "Playful & Modern",
+    "borderRadius": "0.75rem",
+    "shadowStyle": "gradient-based shadows",
+    "spacingScale": [4, 8, 12, 16, 24, 32, 48, 64],
+    "buttonStyle": "pill"
+  }
+}

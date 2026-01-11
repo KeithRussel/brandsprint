@@ -1,0 +1,11 @@
+{
+  "AI Lock": {
+    "prefix": "@ai-lock",
+    "body": [
+      "IMPORTANT:",
+      "Do not change responsibilities outside your role.",
+      "Follow the prompt rules strictly."
+    ],
+    "description": "Add at top of every AI prompt to enforce role separation"
+  }
+}
